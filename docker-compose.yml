@@ -1,0 +1,18 @@
+version: '3.8'
+services:
+  jarvis:
+    build: .
+    container_name: jarvis-ai
+    devices:
+      - /dev/snd:/dev/snd  # Audio-Geräte
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - GOOGLE_APPLICATION_CREDENTIALS=/app/config/google-credentials.json
+      - SMART_HOME_API_URL=${SMART_HOME_API_URL}
+      - SMART_HOME_API_TOKEN=${SMART_HOME_API_TOKEN}
+      - JARVIS_WAKE_WORD=hey jarvis
+    volumes:
+      - ./config:/app/config
+      - ./logs:/app/logs
+    restart: unless-stopped
+    network_mode: host

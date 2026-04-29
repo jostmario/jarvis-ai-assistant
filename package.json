@@ -1,0 +1,28 @@
+{
+  "name": "jarvis-ai-assistant",
+  "version": "1.0.0",
+  "description": "KI-Assistent mit Spracherkennung, ChatGPT und Smart-Home-Integration für Raspberry Pi",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "install-deps": "npm install"
+  },
+  "keywords": ["ai", "jarvis", "raspberry-pi", "smart-home", "chatgpt"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^4.28.0",
+    "node-record-lpcm16": "^1.0.0",
+    "speaker": "^0.5.4",
+    "google-cloud-speech": "^6.0.0",
+    "text-to-speech": "^3.0.0",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.0",
+    "body-parser": "^1.20.2",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
